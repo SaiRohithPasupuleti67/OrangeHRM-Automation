@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="OrangeHRM Automation Suite">
+
+    <test name="OrangeHRM Tests">
+
+        <classes>
+
+            <class name="com.orangehrm.OrangeHRM_Automation.OrangeHRMLoginTest"/>
+
+        </classes>
+
+    </test>
+
+</suite>
